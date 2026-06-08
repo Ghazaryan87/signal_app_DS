@@ -1,0 +1,380 @@
+/* ============================================================================
+   YourCompass / Signal Design Tokens
+   ========================================================================== */
+
+:root {
+  /* Brand Primitives — Teal (Primary) */
+  --signal-teal-50:  #E6FBF7;
+  --signal-teal-100: #C3F4EB;
+  --signal-teal-200: #92EBDB;
+  --signal-teal-300: #57DDC8;
+  --signal-teal-400: #25CBB2;
+  --signal-teal-500: #11B095;
+  --signal-teal-600: #0E927C;
+  --signal-teal-700: #0C7565;
+  --signal-teal-800: #0C5A4F;
+  --signal-teal-900: #0A463E;
+  --signal-teal-950: #052B26;
+
+  /* Brand Primitives — Iris (Accent) */
+  --signal-iris-50:  #EFECFF;
+  --signal-iris-100: #DFD8FF;
+  --signal-iris-200: #C4B6FF;
+  --signal-iris-300: #A48EFF;
+  --signal-iris-400: #835FFF;
+  --signal-iris-500: #6E45F2;
+  --signal-iris-600: #5C32D6;
+  --signal-iris-700: #4A28AC;
+  --signal-iris-800: #392083;
+  --signal-iris-900: #2A1862;
+  --signal-iris-950: #190E3D;
+
+  /* Neutral Primitives — Cool Ink */
+  --signal-ink-0:    #FFFFFF;
+  --signal-ink-50:   #F5F8FA;
+  --signal-ink-100:  #EBF0F4;
+  --signal-ink-150:  #E0E7ED;
+  --signal-ink-200:  #D2DBE3;
+  --signal-ink-300:  #B4C0CB;
+  --signal-ink-400:  #8A97A5;
+  --signal-ink-500:  #63717F;
+  --signal-ink-600:  #495562;
+  --signal-ink-700:  #353F4A;
+  --signal-ink-800:  #232C35;
+  --signal-ink-850:  #1A222A;
+  --signal-ink-900:  #121A21;
+  --signal-ink-950:  #0B1116;
+  --signal-ink-1000: #060A0D;
+
+  /* Semantic Primitives — Status */
+  --signal-success-50:  #E4F8EE;  --signal-success-500: #16A765;  --signal-success-600: #0E8A52;
+  --signal-warning-50:  #FCF1DC;  --signal-warning-500: #E0941A;  --signal-warning-600: #BD7A0F;
+  --signal-error-50:    #FCE9E9;  --signal-error-500:   #E14B4B;  --signal-error-600:   #C5362F;
+  --signal-info-50:     #E6F0FE;  --signal-info-500:    #2E7CF6;  --signal-info-600:    #1E63D6;
+
+  /* Score Ramp (0-100) */
+  --signal-score-critical: #C32A1E;
+  --signal-score-poor:     #E0632A;
+  --signal-score-fair:     #ECA51C;
+  --signal-score-good:     #93B83A;
+  --signal-score-healthy:  #23A866;
+  --signal-score-gradient: conic-gradient(from 135deg, #C32A1E 0%, #E0632A 25%, #ECA51C 50%, #93B83A 72%, #23A866 90%);
+  --signal-score-gradient-linear: linear-gradient(90deg, #C32A1E 0%, #E0632A 25%, #ECA51C 50%, #93B83A 72%, #23A866 100%);
+  --signal-spectrum: linear-gradient(100deg, var(--signal-teal-400) 0%, var(--signal-iris-400) 100%);
+
+  /* Finding Severity Scale */
+  --signal-severity-critical: #D23B2E;
+  --signal-severity-high:     #E0701C;
+  --signal-severity-medium:   #E6B017;
+  --signal-severity-low:      #64798F;
+
+  /* Noise Ratio Scale */
+  --signal-noise-high: #D23B2E;
+  --signal-noise-med:  #E0A21C;
+  --signal-noise-low:  #1F9D5F;
+
+  /* Platform Brand-Color Map */
+  --signal-platform-datadog:      #632CA6;
+  --signal-platform-dynatrace:    #00BEF2;
+  --signal-platform-newrelic:     #1CE783;
+  --signal-platform-splunk:       #FF4F00;
+  --signal-platform-grafana:      #F46800;
+  --signal-platform-prometheus:   #E6522C;
+  --signal-platform-pagerduty:    #06AC38;
+  --signal-platform-azuremonitor: #0078D4;
+  --signal-platform-elastic:      #00BFB3;
+  --signal-platform-opsgenie:     #2684FF;
+
+  /* Brand Content Tokens */
+  --signal-brand-name:       "YourCompass";
+  --signal-brand-poweredby:  "Powered by YourCompass";
+
+  /* Typography */
+  --signal-font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --signal-font-sans:    "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --signal-font-mono:    "JetBrains Mono", ui-monospace, monospace;
+
+  /* Type Scale */
+  --signal-text-display-2xl: 3.75rem;  --signal-leading-display-2xl: 1.04;
+  --signal-text-display-xl:  3rem;     --signal-leading-display-xl:  1.06;
+  --signal-text-display-lg:  2.25rem;  --signal-leading-display-lg:  1.1;
+  --signal-text-h1:          1.875rem; --signal-leading-h1:          1.2;
+  --signal-text-h2:          1.5rem;   --signal-leading-h2:          1.25;
+  --signal-text-h3:          1.25rem;  --signal-leading-h3:          1.3;
+  --signal-text-title:       1.125rem; --signal-leading-title:       1.35;
+  --signal-text-body-lg:     1rem;     --signal-leading-body-lg:     1.5;
+  --signal-text-body:        0.875rem; --signal-leading-body:        1.5;
+  --signal-text-sm:          0.8125rem;--signal-leading-sm:          1.45;
+  --signal-text-caption:     0.75rem;  --signal-leading-caption:     1.35;
+  --signal-text-overline:    0.6875rem;--signal-leading-overline:    1.3;
+
+  --signal-weight-regular:  400;
+  --signal-weight-medium:   500;
+  --signal-weight-semibold: 600;
+  --signal-weight-bold:     700;
+
+  --signal-tracking-tight:    -0.02em;
+  --signal-tracking-snug:     -0.01em;
+  --signal-tracking-normal:    0;
+  --signal-tracking-wide:      0.04em;
+  --signal-tracking-overline:  0.09em;
+
+  /* Spacing */
+  --signal-space-0:   0;
+  --signal-space-1:   0.25rem;  /* 4 */
+  --signal-space-2:   0.5rem;   /* 8 */
+  --signal-space-3:   0.75rem;  /* 12 */
+  --signal-space-4:   1rem;     /* 16 */
+  --signal-space-5:   1.25rem;  /* 20 */
+  --signal-space-6:   1.5rem;   /* 24 */
+  --signal-space-8:   2rem;     /* 32 */
+  --signal-space-10:  2.5rem;   /* 40 */
+  --signal-space-12:  3rem;     /* 48 */
+  --signal-space-16:  4rem;     /* 64 */
+
+  /* Radii */
+  --signal-radius-xs:   4px;
+  --signal-radius-sm:   6px;
+  --signal-radius-md:   8px;
+  --signal-radius-lg:   12px;
+  --signal-radius-xl:   16px;
+  --signal-radius-2xl:  22px;
+  --signal-radius-full: 9999px;
+
+  /* Borders */
+  --signal-border-width:       1px;
+  --signal-border-width-thick:  1.5px;
+  --signal-border-width-data:   2px;
+
+  /* Motion */
+  --signal-ease-out:    cubic-bezier(0.22, 1, 0.36, 1);
+  --signal-ease-inout:  cubic-bezier(0.65, 0, 0.35, 1);
+  --signal-ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --signal-dur-fast:    120ms;
+  --signal-dur-base:    200ms;
+  --signal-dur-slow:    360ms;
+  --signal-dur-gauge:   900ms;
+  --signal-dur-shimmer: 1400ms;
+
+  /* Semantic - Light Mode defaults */
+  --signal-bg:            var(--signal-ink-50);
+  --signal-bg-subtle:     var(--signal-ink-100);
+  --signal-surface:       var(--signal-ink-0);
+  --signal-surface-raised:var(--signal-ink-0);
+  --signal-surface-sunken:var(--signal-ink-100);
+  --signal-overlay:       rgba(11, 17, 22, 0.45);
+  --signal-text:          var(--signal-ink-900);
+  --signal-text-muted:    var(--signal-ink-600);
+  --signal-text-subtle:   var(--signal-ink-500);
+  --signal-text-disabled: var(--signal-ink-400);
+  --signal-text-onbrand:  var(--signal-ink-0);
+  --signal-border:        var(--signal-ink-200);
+  --signal-border-strong: var(--signal-ink-300);
+  --signal-border-subtle: var(--signal-ink-150);
+
+  --signal-color-primary:        var(--signal-teal-600);
+  --signal-color-primary-hover:  var(--signal-teal-700);
+  --signal-color-primary-press:  var(--signal-teal-800);
+  --signal-color-primary-text:   var(--signal-teal-700);
+  --signal-color-primary-weak:   var(--signal-teal-50);
+  --signal-color-primary-ring:   color-mix(in srgb, var(--signal-teal-500) 40%, transparent);
+
+  --signal-color-accent:         var(--signal-iris-500);
+  --signal-color-accent-text:    var(--signal-iris-600);
+  --signal-color-accent-weak:    var(--signal-iris-50);
+
+  --signal-success:  var(--signal-success-600); --signal-success-bg: var(--signal-success-50);
+  --signal-warning:  var(--signal-warning-600); --signal-warning-bg: var(--signal-warning-50);
+  --signal-error:    var(--signal-error-600);   --signal-error-bg:   var(--signal-error-50);
+  --signal-info:     var(--signal-info-600);    --signal-info-bg:    var(--signal-info-50);
+
+  --signal-focus-ring: 0 0 0 3px var(--signal-color-primary-ring);
+
+  --signal-shadow-1: 0 1px 2px rgba(11,17,22,0.06), 0 1px 1px rgba(11,17,22,0.04);
+  --signal-shadow-2: 0 2px 4px rgba(11,17,22,0.06), 0 4px 8px rgba(11,17,22,0.05);
+  --signal-shadow-3: 0 4px 8px rgba(11,17,22,0.07), 0 12px 24px rgba(11,17,22,0.07);
+  --signal-shadow-4: 0 8px 16px rgba(11,17,22,0.08), 0 24px 48px rgba(11,17,22,0.10);
+  --signal-glow-primary: 0 0 0 1px color-mix(in srgb, var(--signal-teal-500) 30%, transparent), 0 6px 24px color-mix(in srgb, var(--signal-teal-500) 22%, transparent);
+
+  --signal-severity-critical-fg: #B5302A;  --signal-severity-critical-bg: #FBEAE8;
+  --signal-severity-high-fg:     #B05A14;  --signal-severity-high-bg:     #FBEEE0;
+  --signal-severity-medium-fg:   #8A6A12;  --signal-severity-medium-bg:   #FAF1D6;
+  --signal-severity-low-fg:      #51637A;  --signal-severity-low-bg:      #EEF1F5;
+
+  --signal-noise-high-fg: #B5302A;  --signal-noise-high-bg: #FBEAE8;
+  --signal-noise-med-fg:  #8A6510;  --signal-noise-med-bg:  #FAF0D4;
+  --signal-noise-low-fg:  #0E8A52;  --signal-noise-low-bg:  #E4F6EC;
+
+  --signal-skeleton-base:   var(--signal-ink-150);
+  --signal-skeleton-sheen:  rgba(255,255,255,0.65);
+  --signal-skeleton-radius: var(--signal-radius-sm);
+
+  --signal-chart-grid:          var(--signal-ink-150);
+  --signal-chart-axis:          var(--signal-ink-300);
+  --signal-chart-label:         var(--signal-text-subtle);
+  --signal-chart-track:         var(--signal-ink-100);
+  --signal-chart-tooltip-bg:    var(--signal-ink-0);
+  --signal-chart-tooltip-border:var(--signal-border);
+  --signal-chart-area-opacity:  0.14;
+  --signal-chart-crosshair:     var(--signal-ink-300);
+
+  /* Chart series — Spectrum (default) */
+  --signal-chart-1: var(--signal-teal-500);
+  --signal-chart-2: var(--signal-iris-500);
+  --signal-chart-3: var(--signal-teal-300);
+  --signal-chart-4: var(--signal-iris-300);
+  --signal-chart-5: var(--signal-info-500);
+  --signal-chart-6: var(--signal-success-500);
+  --signal-chart-7: var(--signal-warning-500);
+  --signal-chart-8: var(--signal-ink-500);
+
+  /* Chart series — Azure cool */
+  --signal-chart-cool-1: #0078D4;
+  --signal-chart-cool-2: #00BEF2;
+  --signal-chart-cool-3: #1AAEC9;
+  --signal-chart-cool-4: #2684FF;
+  --signal-chart-cool-5: #63717F;
+  --signal-chart-cool-6: #0E927C;
+  --signal-chart-cool-7: #6E45F2;
+  --signal-chart-cool-8: #8A97A5;
+
+  /* Chart series — Vibrant */
+  --signal-chart-vibrant-1: #25CBB2;
+  --signal-chart-vibrant-2: #835FFF;
+  --signal-chart-vibrant-3: #E0941A;
+  --signal-chart-vibrant-4: #2E7CF6;
+  --signal-chart-vibrant-5: #16A765;
+  --signal-chart-vibrant-6: #E14B4B;
+  --signal-chart-vibrant-7: #632CA6;
+  --signal-chart-vibrant-8: #FF4F00;
+
+  --signal-brand-suite: "Telemetry Suite";
+}
+
+/* ============================================================================
+   DARK MODE OVERRIDES
+   ========================================================================== */
+:root.dark,
+.dark {
+  --signal-bg:            var(--signal-ink-950);
+  --signal-bg-subtle:     var(--signal-ink-1000);
+  --signal-surface:       var(--signal-ink-900);
+  --signal-surface-raised:var(--signal-ink-850);
+  --signal-surface-sunken:var(--signal-ink-1000);
+  --signal-overlay:       rgba(3, 6, 8, 0.62);
+
+  --signal-text:          var(--signal-ink-50);
+  --signal-text-muted:    var(--signal-ink-300);
+  --signal-text-subtle:   var(--signal-ink-400);
+  --signal-text-disabled: var(--signal-ink-600);
+  --signal-text-onbrand:  var(--signal-ink-1000);
+
+  --signal-border:        color-mix(in srgb, var(--signal-ink-300) 16%, transparent);
+  --signal-border-strong: color-mix(in srgb, var(--signal-ink-300) 28%, transparent);
+  --signal-border-subtle: color-mix(in srgb, var(--signal-ink-300) 9%, transparent);
+
+  --signal-color-primary:        var(--signal-teal-400);
+  --signal-color-primary-hover:  var(--signal-teal-300);
+  --signal-color-primary-press:  var(--signal-teal-500);
+  --signal-color-primary-text:   var(--signal-teal-300);
+  --signal-color-primary-weak:   color-mix(in srgb, var(--signal-teal-500) 16%, transparent);
+  --signal-color-primary-ring:   color-mix(in srgb, var(--signal-teal-400) 45%, transparent);
+
+  --signal-color-accent:         var(--signal-iris-400);
+  --signal-color-accent-text:    var(--signal-iris-300);
+  --signal-color-accent-weak:    color-mix(in srgb, var(--signal-iris-400) 18%, transparent);
+
+  --signal-success:  var(--signal-success-500); --signal-success-bg: color-mix(in srgb, var(--signal-success-500) 16%, transparent);
+  --signal-warning:  var(--signal-warning-500); --signal-warning-bg: color-mix(in srgb, var(--signal-warning-500) 16%, transparent);
+  --signal-error:    var(--signal-error-500);   --signal-error-bg:   color-mix(in srgb, var(--signal-error-500) 16%, transparent);
+  --signal-info:     var(--signal-info-500);    --signal-info-bg:    color-mix(in srgb, var(--signal-info-500) 16%, transparent);
+
+  --signal-focus-ring: 0 0 0 3px var(--signal-color-primary-ring);
+
+  --signal-shadow-1: 0 1px 2px rgba(0,0,0,0.40);
+  --signal-shadow-2: 0 2px 6px rgba(0,0,0,0.45), 0 1px 0 rgba(255,255,255,0.03) inset;
+  --signal-shadow-3: 0 8px 24px rgba(0,0,0,0.50), 0 1px 0 rgba(255,255,255,0.04) inset;
+  --signal-shadow-4: 0 16px 48px rgba(0,0,0,0.60), 0 1px 0 rgba(255,255,255,0.05) inset;
+  --signal-glow-primary: 0 0 0 1px color-mix(in srgb, var(--signal-teal-400) 50%, transparent), 0 0 28px color-mix(in srgb, var(--signal-teal-400) 28%, transparent);
+
+  --signal-severity-critical-fg: #F3796F;  --signal-severity-critical-bg: color-mix(in srgb, var(--signal-severity-critical) 18%, transparent);
+  --signal-severity-high-fg:     #F0995A;  --signal-severity-high-bg:     color-mix(in srgb, var(--signal-severity-high) 18%, transparent);
+  --signal-severity-medium-fg:   #ECC04A;  --signal-severity-medium-bg:   color-mix(in srgb, var(--signal-severity-medium) 18%, transparent);
+  --signal-severity-low-fg:      #9DB0C6;  --signal-severity-low-bg:      color-mix(in srgb, var(--signal-severity-low) 22%, transparent);
+
+  --signal-noise-high-fg: #F3796F;  --signal-noise-high-bg: color-mix(in srgb, var(--signal-noise-high) 18%, transparent);
+  --signal-noise-med-fg:  #ECC04A;  --signal-noise-med-bg:  color-mix(in srgb, var(--signal-noise-med) 18%, transparent);
+  --signal-noise-low-fg:  #44C98A;  --signal-noise-low-bg:  color-mix(in srgb, var(--signal-noise-low) 18%, transparent);
+
+  --signal-skeleton-base:  var(--signal-ink-850);
+  --signal-skeleton-sheen: rgba(255,255,255,0.06);
+
+  --signal-chart-grid:          color-mix(in srgb, var(--signal-ink-300) 14%, transparent);
+  --signal-chart-axis:          color-mix(in srgb, var(--signal-ink-300) 30%, transparent);
+  --signal-chart-label:         var(--signal-text-subtle);
+  --signal-chart-track:         var(--signal-ink-850);
+  --signal-chart-tooltip-bg:    var(--signal-ink-800);
+  --signal-chart-tooltip-border:var(--signal-border-strong);
+  --signal-chart-area-opacity:  0.20;
+  --signal-chart-crosshair:     color-mix(in srgb, var(--signal-ink-300) 40%, transparent);
+}
+
+/* ============================================================================
+   BASE ELEMENT DECORATORS
+   ========================================================================== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--signal-font-sans);
+  font-size: var(--signal-text-body);
+  line-height: var(--signal-leading-body);
+  color: var(--signal-text);
+  background-color: var(--signal-bg);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  transition: color var(--signal-dur-base) var(--signal-ease-inout), background-color var(--signal-dur-base) var(--signal-ease-inout);
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: var(--signal-font-display);
+  font-weight: var(--signal-weight-semibold);
+  letter-spacing: var(--signal-tracking-snug);
+  color: var(--signal-text);
+  margin-bottom: 0.5em;
+}
+
+h1 { font-size: var(--signal-text-h1); line-height: var(--signal-leading-h1); }
+h2 { font-size: var(--signal-text-h2); line-height: var(--signal-leading-h2); }
+h3 { font-size: var(--signal-text-h3); line-height: var(--signal-leading-h3); }
+
+a {
+  color: var(--signal-color-primary-text);
+  text-decoration: none;
+  font-weight: var(--signal-weight-medium);
+  transition: opacity var(--signal-dur-fast);
+}
+a:hover { opacity: 0.85; }
+
+/* Custom Scrollbars */
+.sig-scroll::-webkit-scrollbar { width: 10px; height: 10px; }
+.sig-scroll::-webkit-scrollbar-thumb { background: var(--signal-border-strong); border-radius: 99px; border: 2px solid transparent; background-clip: content-box; }
+.sig-scroll::-webkit-scrollbar-thumb:hover { background: var(--signal-ink-400); background-clip: content-box; }
+.sig-scroll::-webkit-scrollbar-track { background: transparent; }
+
+/* Overline helper */
+.sig-overline {
+  font-family: var(--signal-font-mono);
+  font-size: var(--signal-text-overline);
+  line-height: var(--signal-leading-overline);
+  letter-spacing: var(--signal-tracking-overline);
+  text-transform: uppercase;
+  color: var(--signal-text-subtle);
+  font-weight: var(--signal-weight-medium);
+  display: block;
+}
+
+/* Monospace helpers */
+.sig-mono { font-family: var(--signal-font-mono); font-variant-numeric: tabular-nums; }
+.sig-tnum { font-variant-numeric: tabular-nums; }
+.sig-display { font-family: var(--signal-font-display); }
+

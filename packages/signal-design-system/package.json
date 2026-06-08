@@ -1,0 +1,38 @@
+{
+  "name": "@yourcompass/signal-design-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "YourCompass Signal design tokens, sig-* components, and Fluent UI v9 theme bridge",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": ["dist", "styles"],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepare": "npm run build"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./styles": "./styles/index.css",
+    "./styles/tokens": "./styles/tokens.css",
+    "./styles/components": "./styles/components.css",
+    "./fluent-theme": {
+      "types": "./dist/fluent-theme.d.ts",
+      "import": "./dist/fluent-theme.js"
+    },
+    "./theme-boot": {
+      "types": "./dist/theme-boot.d.ts",
+      "import": "./dist/theme-boot.js"
+    }
+  },
+  "peerDependencies": {
+    "@fluentui/react-components": ">=9.54.0"
+  },
+  "devDependencies": {
+    "@fluentui/react-components": "^9.54.0",
+    "typescript": "^5.5.0"
+  }
+}
